@@ -37,9 +37,9 @@ Todo se guarda **solo en el celular** (no necesita internet). En ⚙️ Ajustes 
 
 ## Instalarla en Android
 
-La app tiene que estar publicada en una dirección `https://` (gratis, por ejemplo en GitHub Pages o Netlify). Luego:
+La app está publicada en: **https://slenorth.github.io/palchorizo/**
 
-1. Abre la dirección en **Chrome** en el celular.
+1. Abre esa dirección en **Chrome** en el celular.
 2. Toca el botón verde **📲 Instalar la app** (o el menú ⋮ → *Instalar aplicación*).
 3. Queda el ícono de PALCHORIZO en el celular y funciona sin internet.
 
