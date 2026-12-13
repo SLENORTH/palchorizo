@@ -8,6 +8,7 @@ App para el celular (Android) que lleva las ventas y el inventario de cada día.
 | Chorizo con papa | $8.000 | 1 chorizo + 1 papa |
 | Chorizo con arepa | $8.000 | 1 chorizo + 1 arepa (cuando se acaban las papas) |
 | Pincho de pollo | $10.000 | 1 pincho + 1 papa |
+| Pincho con arepa | $10.000 | 1 pincho + 1 arepa (cuando se acaban las papas) |
 
 Los precios se cambian en ⚙️ **Ajustes**.
 
@@ -21,6 +22,9 @@ Los precios se cambian en ⚙️ **Ajustes**.
    - lo que dice el inventario (**entregado − lo que quedó**).
 
    Si no cuadra, te dice cuánta plata falta y de qué producto. También puedes anotar la plata que hay en la caja.
+   - Si faltan las dos cosas de un producto (por ejemplo, un pincho y una arepa), lo cuenta como **vendido sin anotar**.
+   - Si falta una sola cosa (solo una papa o solo un chorizo), lo avisa como **pérdida** (¿se dañó o se regaló?).
+   - Ojo: un *chorizo con papa + pincho con arepa* gasta lo mismo que un *chorizo con arepa + pincho de pollo*. En ese caso la app no puede saber cuál de los dos pares fue, pero la plata da igual con los precios actuales.
 5. **Cerrar el día**: queda guardado en **📅 Historial** y lo puedes mandar por WhatsApp.
 
 > El día sigue abierto hasta que hagas el corte, así que si vendes después de medianoche no se parte en dos.
