@@ -78,7 +78,7 @@ main{max-width:560px;margin:0 auto;padding:14px 14px 0}
 .alcanza.poco{color:#C1121F}
 
 .titulito{margin:22px 4px 8px;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
-.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(58px,1fr));gap:8px}
 .chipInv{background:#fff;border-radius:16px;padding:8px 4px;text-align:center;box-shadow:var(--sombra)}
 .chipInv svg{width:38px;height:38px;margin:0 auto;background:var(--l);border-radius:12px;padding:3px}
 .chipInv b{display:block;font-size:20px;font-weight:900;margin-top:2px}
@@ -116,6 +116,7 @@ main{max-width:560px;margin:0 auto;padding:14px 14px 0}
 
 /* ---------- Inventario ---------- */
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.grid2 > .inv:last-child:nth-child(odd){grid-column:1 / -1;width:calc(50% - 6px);justify-self:center}
 .inv{background:#fff;border-radius:var(--r);box-shadow:var(--sombra);padding:12px;text-align:center}
 .inv .img{width:68px;height:68px;margin:0 auto;border-radius:20px;background:var(--l);display:grid;place-items:center}
 .inv .img svg{width:60px;height:60px}
@@ -194,9 +195,9 @@ main{max-width:560px;margin:0 auto;padding:14px 14px 0}
 .hist .dia span{font-size:11px;font-weight:800;text-transform:uppercase;color:var(--muted)}
 .hist .info{flex:1;min-width:0}
 .hist .t{font-weight:900;text-transform:capitalize}
-.hist .mini{display:flex;gap:8px;margin-top:3px;font-size:13px;font-weight:800;color:var(--muted)}
+.hist .mini{display:flex;flex-wrap:wrap;gap:2px 8px;margin-top:3px;font-size:13px;font-weight:800;color:var(--muted)}
 .hist .mini span{display:flex;align-items:center;gap:2px}
-.hist .mini svg{width:26px;height:21px}
+.hist .mini svg{width:23px;height:19px}
 .hist .monto{text-align:right;font-weight:900;font-size:16px;flex:none}
 .hist .monto small{display:inline-block;font-size:10px;font-weight:900;padding:2px 7px;border-radius:99px;margin-top:4px}
 .chipC{background:#E9F7EC;color:var(--verde2)}
@@ -284,6 +285,17 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;displ
       <circle cx="70" cy="48" r="4" fill="#F8E08E"/>
       <circle cx="80" cy="57" r="1.6" fill="#C9A232"/><circle cx="73" cy="60" r="1.4" fill="#C9A232"/><circle cx="82" cy="49" r="1.3" fill="#C9A232"/>
     </symbol>
+    <!-- Chorizo con arepa: arepa asada con el chorizo encima y palillo -->
+    <symbol id="p-chorizoarepa" viewBox="0 0 100 80">
+      <ellipse cx="50" cy="73" rx="44" ry="6" fill="#000" opacity=".1"/>
+      <ellipse cx="50" cy="59" rx="43" ry="14" fill="#E6D09C"/>
+      <ellipse cx="50" cy="53" rx="43" ry="14" fill="#FBF0D2"/>
+      <g fill="#D7AE5F"><ellipse cx="22" cy="53" rx="5" ry="2"/><ellipse cx="77" cy="51" rx="5" ry="2"/><ellipse cx="70" cy="60" rx="4" ry="1.6"/><ellipse cx="32" cy="61" rx="4" ry="1.6"/><ellipse cx="52" cy="62" rx="3" ry="1.3"/></g>
+      <path d="M48 6L45 34" stroke="#D8B27C" stroke-width="3" stroke-linecap="round"/>
+      <path d="M13 51l6-3M87 51l-6-3" stroke="#E8D6BA" stroke-width="3" stroke-linecap="round"/>
+      <path d="M22 47Q50 23 78 47" fill="none" stroke="#B23A1E" stroke-width="16" stroke-linecap="round"/>
+      <path d="M30 40Q50 25 68 37" fill="none" stroke="#D9603E" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
     <!-- Pincho de pollo con papa en la punta -->
     <symbol id="p-pincho" viewBox="0 0 100 80">
       <ellipse cx="50" cy="71" rx="40" ry="6" fill="#000" opacity=".1"/>
@@ -313,6 +325,13 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;displ
       <path d="M20 52C18 32 40 22 60 25C80 28 88 46 82 62C76 78 52 82 36 76C26 72 21 64 20 52Z" fill="#E5B65A"/>
       <path d="M30 44C32 34 44 30 54 31" stroke="#F3D58F" stroke-width="5" fill="none" stroke-linecap="round"/>
       <g fill="#B98A35"><circle cx="40" cy="58" r="2.4"/><circle cx="62" cy="48" r="2"/><circle cx="66" cy="64" r="2.4"/><circle cx="50" cy="68" r="1.8"/></g>
+    </symbol>
+    <symbol id="i-arepa" viewBox="0 0 100 100">
+      <ellipse cx="50" cy="81" rx="38" ry="6" fill="#000" opacity=".1"/>
+      <ellipse cx="50" cy="61" rx="39" ry="18" fill="#E6D09C"/>
+      <ellipse cx="50" cy="54" rx="39" ry="18" fill="#FBF0D2"/>
+      <g fill="#D7AE5F"><ellipse cx="35" cy="50" rx="6" ry="2.4"/><ellipse cx="58" cy="46" rx="5" ry="2"/><ellipse cx="63" cy="59" rx="6" ry="2.4"/><ellipse cx="42" cy="61" rx="4" ry="1.8"/><ellipse cx="74" cy="52" rx="3" ry="1.4"/></g>
+      <path d="M24 49Q34 40 50 40" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".85"/>
     </symbol>
     <symbol id="i-chorizo" viewBox="0 0 100 100">
       <ellipse cx="50" cy="80" rx="38" ry="6" fill="#000" opacity=".1"/>
@@ -376,17 +395,21 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;displ
    - Los precios se pueden cambiar desde ⚙️ Ajustes.
    ========================================================= */
 const PRODUCTOS = [
-  { id:'choriperro',  nombre:'Choriperro',       receta:{ chorizo:1, pan:1 },  c:'#E63946', c2:'#A4161A', c3:'#FDE2E4' },
-  { id:'chorizopapa', nombre:'Chorizo con papa', receta:{ chorizo:1, papa:1 }, c:'#F77F00', c2:'#B35C00', c3:'#FFE8CC' },
-  { id:'pincho',      nombre:'Pincho de pollo',  receta:{ pincho:1, papa:1 },  c:'#2A9D8F', c2:'#1D6F65', c3:'#D7F2EE' },
+  { id:'choriperro',   nombre:'Choriperro',        receta:{ chorizo:1, pan:1 },   c:'#E63946', c2:'#A4161A', c3:'#FDE2E4' },
+  { id:'chorizopapa',  nombre:'Chorizo con papa',  receta:{ chorizo:1, papa:1 },  c:'#F77F00', c2:'#B35C00', c3:'#FFE8CC' },
+  { id:'chorizoarepa', nombre:'Chorizo con arepa', receta:{ chorizo:1, arepa:1 }, c:'#7D4E9E', c2:'#563470', c3:'#EFE3F7' },
+  { id:'pincho',       nombre:'Pincho de pollo',   receta:{ pincho:1, papa:1 },   c:'#2A9D8F', c2:'#1D6F65', c3:'#D7F2EE' },
 ];
+/* f:true = la palabra es femenina (para escribir "papas entregadas", "agrégalas", etc.) */
 const INSUMOS = [
   { id:'pan',     nombre:'Panes',    uno:'pan',     emoji:'🥖', l:'#FDEBD5' },
-  { id:'papa',    nombre:'Papas',    uno:'papa',    emoji:'🥔', l:'#FBF1D3' },
+  { id:'papa',    nombre:'Papas',    uno:'papa',    emoji:'🥔', l:'#FBF1D3', f:true },
+  { id:'arepa',   nombre:'Arepas',   uno:'arepa',   emoji:'🫓', l:'#F6EEDB', f:true },
   { id:'chorizo', nombre:'Chorizos', uno:'chorizo', emoji:'🌭', l:'#FBDADC' },
   { id:'pincho',  nombre:'Pinchos',  uno:'pincho',  emoji:'🍢', l:'#FCE1D9' },
 ];
-const PRECIOS_BASE = { choriperro:10000, chorizopapa:8000, pincho:10000 };
+const PRECIOS_BASE = { choriperro:10000, chorizopapa:8000, chorizoarepa:8000, pincho:10000 };
+const gen = (i, masc, fem) => i.f ? fem : masc;
 const CLAVE = 'palchorizo.datos.v1';
 
 /* ================= Utilidades ================= */
@@ -465,12 +488,13 @@ const totalBotones = j => PRODUCTOS.reduce((s, p) => s + j.ventas[p.id] * j.prec
 /* Lo que quedó: lo contado a mano, o si no se contó, lo que debería quedar */
 function conteoEf(j){ const q = queda(j); return Object.fromEntries(INSUMOS.map(i => [i.id, j.conteo[i.id] == null ? q[i.id] : j.conteo[i.id]])); }
 /* Ventas según inventario = lo entregado − lo que quedó.
-   Panes gastados → choriperros · Pinchos gastados → pinchos
-   Chorizos gastados − choriperros → chorizos con papa · Las papas sirven de verificación */
+   Panes gastados → choriperros · Arepas gastadas → chorizos con arepa · Pinchos gastados → pinchos
+   Chorizos gastados − choriperros − chorizos con arepa → chorizos con papa · Las papas sirven de verificación */
 function ventasInventario(j){
   const c = conteoEf(j);
   const gastado = Object.fromEntries(INSUMOS.map(i => [i.id, j.entregado[i.id] - c[i.id]]));
-  const ventas = { choriperro:gastado.pan, pincho:gastado.pincho, chorizopapa:gastado.chorizo - gastado.pan };
+  const ventas = { choriperro:gastado.pan, chorizoarepa:gastado.arepa, pincho:gastado.pincho,
+                   chorizopapa:gastado.chorizo - gastado.pan - gastado.arepa };
   const difPapas = gastado.papa - (ventas.chorizopapa + ventas.pincho);
   return { ventas, gastado, difPapas };
 }
@@ -480,7 +504,7 @@ function mensajes(j){
   const vi = ventasInventario(j), out = [];
   const neg = INSUMOS.filter(i => vi.gastado[i.id] < 0);
   if (neg.length) out.push(['mal', `Quedaron más ${neg.map(i => i.nombre.toLowerCase()).join(' y ')} de lo que se entregó. Revisa el conteo.`]);
-  else if (vi.ventas.chorizopapa < 0) out.push(['mal', 'Se gastaron más panes que chorizos. Revisa el conteo de panes y chorizos.']);
+  else if (vi.ventas.chorizopapa < 0) out.push(['mal', 'Se gastaron más panes y arepas que chorizos. Revisa el conteo de panes, arepas y chorizos.']);
   if (!neg.length && vi.difPapas > 0) out.push(['aviso', `Faltan ${vi.difPapas} ${vi.difPapas === 1 ? 'papa que no aparece' : 'papas que no aparecen'} en las ventas (¿se dañaron o se regalaron?).`]);
   if (!neg.length && vi.difPapas < 0) out.push(['aviso', `Sobran ${-vi.difPapas} ${vi.difPapas === -1 ? 'papa' : 'papas'} de más según las ventas. Revisa el conteo de papas.`]);
   const d = totalInv(j) - totalBotones(j);
@@ -522,7 +546,7 @@ function tarjetaInicio(){
     <div class="trio">${icoProd('chorizopapa')}${icoProd('choriperro')}${icoProd('pincho')}</div>
     <h2>${yaHoy ? '¡Día cerrado! ✅' : '¡Buen día! ☀️'}</h2>
     <p>${yaHoy ? 'El corte de hoy ya quedó guardado. Si vas a vender otra vez, empieza una jornada nueva.'
-               : 'Empieza el día anotando el inventario que entregas: panes, papas, chorizos y pinchos.'}</p>
+               : 'Empieza el día anotando el inventario que entregas: panes, papas, arepas, chorizos y pinchos.'}</p>
     <button class="btn grande" data-a="empezar">${yaHoy ? 'Empezar otra jornada' : 'Empezar el día'} →</button>
   </div>`;
 }
@@ -583,14 +607,14 @@ function renderInventario(){
     h += `<div class="inv" data-i="${i.id}" style="--l:${i.l}">
       <div class="img">${icoIns(i.id)}</div>
       <h3>${i.nombre}</h3>
-      <button class="num" data-a="inv-num" data-i="${i.id}" data-num="${i.id}">${e}<small>entregados</small></button>
+      <button class="num" data-a="inv-num" data-i="${i.id}" data-num="${i.id}">${e}<small>${gen(i, 'entregados', 'entregadas')}</small></button>
       <div class="pasos">
         <button class="menos" data-a="inv" data-i="${i.id}" data-n="-1" aria-label="Quitar uno">−</button>
         <button class="mas" data-a="inv" data-i="${i.id}" data-n="1" aria-label="Agregar uno">+</button>
       </div>
       <div class="rapidos">${[5, 10, 20].map(n => `<button data-a="inv" data-i="${i.id}" data-n="${n}">+${n}</button>`).join('')}</div>
       <div class="barra"><span style="width:${pct}%"></span></div>
-      <div class="usoTxt">Usados <b>${u[i.id]}</b> · Quedan <b>${q[i.id]}</b></div>
+      <div class="usoTxt">${gen(i, 'Usados', 'Usadas')} <b>${u[i.id]}</b> · Quedan <b>${q[i.id]}</b></div>
     </div>`;
   }
   h += `</div><button class="btn grande rojo" data-a="ir" data-v="vender">🔥 Listo, ¡a vender!</button>`;
@@ -687,8 +711,12 @@ function vender(pid, btn){
   const p = producto(pid), q = queda(j);
   const falta = Object.entries(p.receta).find(([i, n]) => q[i] < n);
   if (falta) {
+    const i = insumo(falta[0]);
     vibrar([60, 40, 60]); sacudir(`.prod[data-p="${pid}"]`);
-    toast(`No hay ${insumo(falta[0]).nombre.toLowerCase()} ${insumo(falta[0]).emoji} — agrégalos en Inventario`);
+    if (pid === 'chorizopapa' && i.id === 'papa' && alcanza(j, producto('chorizoarepa')) > 0) {
+      toast('Se acabaron las papas 🥔 — vende Chorizo con arepa 🫓');
+      animar('.prod[data-p="chorizoarepa"]', 'pop');
+    } else toast(`No hay ${i.nombre.toLowerCase()} ${i.emoji} — ${gen(i, 'agrégalos', 'agrégalas')} en Inventario`);
     return;
   }
   const r = btn.getBoundingClientRect();
@@ -717,7 +745,7 @@ function cambiarInv(iid, n){
 }
 function escribirInv(iid){
   const j = actual(), i = insumo(iid);
-  teclado({ titulo:`${i.nombre} entregados`, icono:iid, valor:j.entregado[iid],
+  teclado({ titulo:`${i.nombre} ${gen(i, 'entregados', 'entregadas')}`, icono:iid, valor:j.entregado[iid],
     ok:v => { if (fijarEntregado(iid, v)) { render(); animar(`[data-num="${iid}"]`, 'pop'); } } });
 }
 function traer(){
@@ -733,7 +761,7 @@ function cambiarCont(iid, n){
 }
 function escribirCont(iid){
   const j = actual(), i = insumo(iid);
-  teclado({ titulo:`¿Cuántos ${i.nombre.toLowerCase()} quedaron?`, icono:iid, valor:conteoEf(j)[iid],
+  teclado({ titulo:`¿${gen(i, 'Cuántos', 'Cuántas')} ${i.nombre.toLowerCase()} quedaron?`, icono:iid, valor:conteoEf(j)[iid],
     ok:v => { j.conteo[iid] = v; guardar(); render(); animar(`[data-cnum="${iid}"]`, 'pop'); } });
 }
 function escribirPlata(){
@@ -952,8 +980,14 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) rend
 
 render();
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-if ('serviceWorker' in navigator && location.protocol.startsWith('http'))
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  /* Cuando llega una versión nueva de la app, se recarga sola (los datos ya están guardados) */
+  const habiaVersion = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (habiaVersion && !capa.classList.contains('on')) location.reload();
+  });
+}
 </script>
 </body>
 </html>

@@ -6,6 +6,7 @@ App para el celular (Android) que lleva las ventas y el inventario de cada día.
 |---|---|---|
 | Choriperro | $10.000 | 1 chorizo + 1 pan |
 | Chorizo con papa | $8.000 | 1 chorizo + 1 papa |
+| Chorizo con arepa | $8.000 | 1 chorizo + 1 arepa (cuando se acaban las papas) |
 | Pincho de pollo | $10.000 | 1 pincho + 1 papa |
 
 Los precios se cambian en ⚙️ **Ajustes**.
@@ -13,7 +14,7 @@ Los precios se cambian en ⚙️ **Ajustes**.
 ## Cómo se usa (cada día)
 
 1. **☀️ Empezar el día**: toca el botón verde.
-2. **📦 Inventario**: anota cuánto entregas de panes, papas, chorizos y pinchos (con **+ / −**, con los atajos +5 +10 +20, o tocando el número para escribirlo). Si sobró algo de ayer, el botón **♻️ Traer lo que sobró** lo suma.
+2. **📦 Inventario**: anota cuánto entregas de panes, papas, arepas, chorizos y pinchos (con **+ / −**, con los atajos +5 +10 +20, o tocando el número para escribirlo). Si sobró algo de ayer, el botón **♻️ Traer lo que sobró** lo suma.
 3. **🔥 Vender**: cada venta es un toque en **+**. Si te equivocas, toca **−**. La app descuenta el inventario sola y te avisa cuando algo se está acabando.
 4. **✂️ Corte**: al final cuenta lo que te quedó. La app compara:
    - lo que se registró con los botones, contra

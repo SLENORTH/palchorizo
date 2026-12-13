@@ -1,6 +1,6 @@
 /* Guarda la app en el celular para que funcione sin internet.
    Si cambias la app, sube el número de versión para que los celulares la actualicen. */
-const CACHE = 'palchorizo-v1';
+const CACHE = 'palchorizo-v2';
 const ARCHIVOS = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', e => {
